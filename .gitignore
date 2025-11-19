@@ -1,0 +1,12 @@
+node_modules/
+discord_clone.db
+.env
+*.log
+.DS_Store
+dist/
+build/
+.env.local
+.env.production
+.env.development
+uploads/*
+!uploads/.gitkeep
